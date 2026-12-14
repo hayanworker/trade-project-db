@@ -1,0 +1,19 @@
+{
+  "name": "trade-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Учебный API для учёта товаров, прайс-листов и продаж",
+  "scripts": {
+    "start": "node app/server.js",
+    "seed": "node app/seed.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "pg": "^8.16.0",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.7",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
